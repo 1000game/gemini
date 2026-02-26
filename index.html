@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Metaverse Pro - Fixed</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="loader"></div>
+        <p id="loading-text">Loading Assets...</p>
+    </div>
+
+    <div id="home-screen" class="overlay">
+        <h1>METAVERSE</h1>
+        <button id="play-btn">PLAY METAVERSE</button>
+        <button id="settings-btn">SETTINGS</button>
+    </div>
+
+    <div id="settings-menu" class="overlay hidden">
+        <h2>Settings</h2>
+        <label>Ground: <input type="color" id="ground-color" value="#228b22"></label><br>
+        <label>Sky: <input type="color" id="sky-color" value="#87ceeb"></label><br>
+        <label>Character: <input type="color" id="char-color" value="#ffffff"></label><br><br>
+        <label>Monkey Color: <input type="color" id="monkey-color" value="#ff4444"></label><br>
+        <button id="save-settings">SAVE & CLOSE</button>
+    </div>
+
+    <button id="back-home-btn" class="ui-btn hidden">BACK TO HOME</button>
+    <div id="joystick-container">
+        <div id="joystick-knob"></div>
+    </div>
+    <button id="jump-btn" class="ui-btn hidden">JUMP</button>
+
+    <canvas id="game-canvas"></canvas>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+                "cannon-es": "https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/cannon-es.js"
+            }
+        }
+    </script>
+    <script type="module" src="scene.js"></script>
+</body>
+</html>

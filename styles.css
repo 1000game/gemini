@@ -1,0 +1,31 @@
+body, html { margin: 0; padding: 0; overflow: hidden; font-family: 'Segoe UI', sans-serif; background: #000; }
+#game-canvas { display: block; width: 100vw; height: 100vh; }
+
+.overlay {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.9); display: flex; flex-direction: column;
+    justify-content: center; align-items: center; z-index: 10; color: white;
+}
+.hidden { display: none !important; }
+
+button {
+    padding: 12px 30px; font-size: 1rem; cursor: pointer;
+    background: #00ff88; border: none; margin: 5px; border-radius: 50px;
+    font-weight: bold; color: #111;
+}
+
+#joystick-container {
+    position: absolute; bottom: 50px; left: 50px;
+    width: 100px; height: 100px; background: rgba(255,255,255,0.1);
+    border: 2px solid rgba(255,255,255,0.3); border-radius: 50%; z-index: 5;
+    touch-action: none; display: none; align-items: center; justify-content: center;
+}
+
+#joystick-knob { width: 40px; height: 40px; background: #00ff88; border-radius: 50%; pointer-events: none; }
+
+.ui-btn { position: absolute; z-index: 5; }
+#jump-btn { bottom: 60px; right: 40px; width: 70px; height: 70px; border-radius: 50%; background: rgba(0, 255, 136, 0.5); }
+#back-home-btn { top: 20px; left: 20px; padding: 10px 20px; background: rgba(255,0,0,0.6); color: white; }
+
+.loader { border: 5px solid #333; border-top: 5px solid #00ff88; border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; }
+@keyframes spin { 100% { transform: rotate(360deg); } }
